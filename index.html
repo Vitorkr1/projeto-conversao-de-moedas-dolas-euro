@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Money</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Convert Money</h1>
+    </header>
+
+    <main>
+
+        <label>
+            Converter <b>de</b>
+            <select>
+                <option>
+                    R$ Real brasileiro
+                </option>
+            </select>
+        </label>
+
+         <label>
+            Converter <b>Para</b>
+            <select id="select">
+                <option>
+                    US$ Dolar americano
+                </option>
+                <option>
+                  € Euro
+                </option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input id="input" placeholder="R$10.000">
+        </label>
+
+        <button id="button" type="button">Converter</button>
+
+        <section>
+            <div class="brasileua">
+                <img src="bandeira-do-brasil-768x538.png" alt="band" width="50px" height="50px">
+                <p class="para">Real</p>
+
+                <p class="Valor" id="convertvalor">R$ 0.00</p>
+            </div>
+            <br><br>
+
+             <div class="brasileua">
+                <img src="bandeira-dos-estados-unidos-eua-768x404.png" id="imgeua" alt="euab" width="50px" height="50px">
+                <p class="para" id="para">Dólar americano</p>
+
+                <p class="Valor" id="saidavl">US$ 0.00</p>
+            </div>
+
+
+        </section>
+    </main>
+</div>
+
+
+    
+</body>
+<script src="script.js"></script>
+</html>
