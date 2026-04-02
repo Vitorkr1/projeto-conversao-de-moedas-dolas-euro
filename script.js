@@ -1,11 +1,14 @@
+const { response } = require("express")
+
 const button = document.getElementById("button")
 
 const selectt = document.getElementById("select")
 
-const dolar = 5.2
+const dolar = api.USDBRL.high
+const euro = api.EURBRL.high
 
-const euro = 6.08
-const convertvalor = () => {
+
+const convertvalor =  async () => {
 
     const entradaReais = document.getElementById("input").value
     const realvalor = document.getElementById("convertvalor")
@@ -19,6 +22,7 @@ const convertvalor = () => {
 
     ).format(entradaReais);
 
+    const api =  await fetch(" https://economia.awesomeapi.com.br/last/USD-BRL,EUR-BRL,BTC-BRL").then(response => response.json())
 
 
 
